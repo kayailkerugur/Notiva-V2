@@ -6,6 +6,7 @@
 
 Write notes, plan tasks with deadlines and reminders, group everything into folders, and see your week on a calendar. Everything stays on your device.
 
+[![App Store](https://img.shields.io/badge/App_Store-Available-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/tr/app/notiva-notes-tasks-focus/id6450840399)
 ![Swift](https://img.shields.io/badge/Swift-5-F05138?logo=swift&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-26-000000?logo=apple&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/UI-SwiftUI-1575F9)
@@ -203,7 +204,7 @@ Issues and pull requests are welcome. For larger changes, please open an issue f
 
 **İlker Kaya**, iOS developer
 
-[Portfolio](https://www.ilkerkaya.me/) · [LinkedIn](https://www.linkedin.com/in/ilker-ugur-kaya/)
+[App Store](https://apps.apple.com/tr/app/notiva-notes-tasks-focus/id6450840399) · [Portfolio](https://www.ilkerkaya.me/) · [LinkedIn](https://www.linkedin.com/in/ilker-ugur-kaya/)
 
 ---
 
